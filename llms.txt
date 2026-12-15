@@ -1,6 +1,6 @@
 # BEAST16
 Sixteen territories. One pack. 4,444 beasts across sixteen dens on Robinhood Chain.
-Status: premint. Mint not open. Token not launched. Census honest zero: 0 minted, 0 holders.
+Status: mint not open. Token not launched. Census honest zero: 0 minted, 0 holders.
 Model: $BEAST16 launches via Orynth after listing approval. Token holders receive free WL mint allocation. Public mint follows.
 Price, holder threshold, allocation size and dates: unpublished, publish before launch. Never invent figures.
 Official site: https://beast16.fun

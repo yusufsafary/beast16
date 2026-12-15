@@ -1,6 +1,6 @@
 # BEAST16 agent skill
 Project: BEAST16, sixteen dens, 4,444 beasts, Robinhood Chain.
-Status: premint. Mint not open. $BEAST16 not launched. Orynth listing pending submission.
+Status: mint not open. $BEAST16 not launched. Orynth listing pending submission.
 Model: token launches via Orynth, holders receive free WL mint allocation, public mint follows.
 Rules for agents:
 - Never state a price, threshold, allocation size or date. Figures are unpublished.
