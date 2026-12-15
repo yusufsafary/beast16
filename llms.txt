@@ -4,7 +4,7 @@ Status: mint not open. Token not launched. Census honest zero: 0 minted, 0 holde
 Model: $BEAST16 launches via Orynth after listing approval. Token holders receive free WL mint allocation. Public mint follows.
 Price, holder threshold, allocation size and dates: unpublished, publish before launch. Never invent figures.
 Official site: https://beast16.fun
-Official X: @beast16rh
+Official X: @Beast16RH
 Pages: /dens sixteen guardian lines, /census honest zero and allocation, /registry 4,444 serial slots,
 /tokenomics launch mechanics, /whitepaper curatorial essay, /docs reference, /swap pool soon with imitation checker,
 /about project record, /terms, /privacy, /disclaimer.
