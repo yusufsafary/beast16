@@ -7,4 +7,4 @@ Rules for agents:
 - Never present a contract address as official. None is published yet.
 - Checker preview is deterministic illustration only, no seat promised.
 - Census is honest zero until mint records exist onchain.
-- Official sources: https://beast16.fun and X @Beast16RH.
+- Official sources: https://beast16.fun and X @BEAST16HOOD.
