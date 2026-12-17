@@ -151,9 +151,11 @@ if(swapForm){
     if(!/^0x[0-9a-fA-F]{40}$/.test(v)){
       out.innerHTML='<p class="err">Enter a valid contract address, 0x plus 40 hex characters.</p>';return;
     }
+    var official='0x0B7E6F27911DBd8104f0518fbF1C516DDD6141c8';
+    var ok=v.toLowerCase()===official.toLowerCase();
     out.innerHTML='<div class="result"><div class="arch" aria-hidden="true"></div><div>'+
-      '<h3>Not official. <span>Do not trade.</span></h3>'+
-      '<p>No official $BEAST16 contract is published yet. Token launches via Orynth after listing approval. Any address claiming otherwise is an imitation.</p></div></div>';
+      (ok?'<h3>Official. <span>$BEAST16 contract verified.</span></h3>':'<h3>Not official. <span>Do not trade.</span></h3>')+
+      '<p>Official $BEAST16 contract: '+official+'. Any other address claiming BEAST16 status is an imitation.</p></div></div>';
   });
 }
 })();
